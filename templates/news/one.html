@@ -1,0 +1,12 @@
+{% extends 'news/base.html' %}
+{% load static %}
+
+{% block content %}
+<h1>1 ta  YANGILIK</h1>
+<div style='text-align: center'>
+    <h2 style="line-height: 45px">{{ new.title }}</h2><hr>
+    {{ new.body }}<hr>
+    {{ new.published_time}}<hr>
+    <img style="margin-bottom: 30px" src={{ new.image.url }} alt="good job" width=500px>
+</div>
+{% endblock content %}
